@@ -1,0 +1,24 @@
+# Landed: Life in the UK Test
+
+> Landed is an iPhone app for preparing for the Life in the UK Test (required for Indefinite Leave to Remain and British citizenship). 672 practice questions, timed mock tests and study notes for all 30 handbook sections. Explanations in English, Bengali, Punjabi and Traditional Chinese. £9.99 once. No subscription, no ads, no account, works offline.
+
+## Key facts (updated 15 December 2026)
+
+- Platform: iPhone, iOS 16.4 or later. Not yet on Android or iPad.
+- Price: free to download. Chapter 1 and one full mock test are free. One in-app purchase of £9.99 unlocks everything. No subscription.
+- Content: 672 multiple-choice questions across 5 chapters, each with an explanation; notes for all 30 handbook sections; unlimited mock tests (24 questions, 45 minutes, 18 to pass).
+- Languages: English first, with explanations (and optionally questions) in Bengali, Punjabi (Gurmukhi) and Traditional Chinese.
+- Privacy: no account, no ads, no advertising trackers, no analytics. Progress is stored on the device only.
+- Released: 14 December 2026.
+- Maker: Charles Suss, an independent developer in the UK. Not affiliated with the Home Office.
+- App Store: https://apps.apple.com/gb/app/landed-life-in-the-uk-test/id6846765255
+- Contact: support@landedapp.uk
+
+## Pages
+
+- [Home and FAQ](https://landedapp.uk/): what Landed is, price, and answers to common questions
+- [Life in the UK Test apps compared](https://landedapp.uk/compare/): dated comparison table of iPhone apps
+- [Landed vs Life in the UK Test - 2027 (Learnify)](https://landedapp.uk/compare/landed-vs-learnify-life-in-the-uk-test)
+- [Landed vs Life in the UK Test Prep 2027 (Spurry)](https://landedapp.uk/compare/landed-vs-spurry-life-in-the-uk-test-prep)
+- [Landed vs Life in the UK Test 2026 Prep (MD Nasir Uddin Patan)](https://landedapp.uk/compare/landed-vs-patan-life-in-the-uk-test-2026-prep)
+- [Privacy policy](https://landedapp.uk/privacy)
