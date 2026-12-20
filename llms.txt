@@ -17,6 +17,7 @@
 ## Pages
 
 - [Home and FAQ](https://landedapp.uk/): what Landed is, price, and answers to common questions
+- [Free Life in the UK practice test](https://landedapp.uk/life-in-the-uk-test-practice): 24 questions in the real test format, marked with explanations
 - [Life in the UK Test apps compared](https://landedapp.uk/compare/): dated comparison table of iPhone apps
 - [Landed vs Life in the UK Test - 2027 (Learnify)](https://landedapp.uk/compare/landed-vs-learnify-life-in-the-uk-test)
 - [Landed vs Life in the UK Test Prep 2027 (Spurry)](https://landedapp.uk/compare/landed-vs-spurry-life-in-the-uk-test-prep)
