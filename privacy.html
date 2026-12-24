@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Landed: Life in the UK Test</title>
-<meta name="description" content="How the Landed app handles your data. No account, no ads, no tracking.">
+<meta name="description" content="How the Landed app handles your data. No account, no ads, no advertising trackers.">
 <style>
   :root { --pine:#1E4B43; --cream:#FBF3E7; --amber:#F4A340; --ink:#1d2523; --muted:#5b6663; --line:#e6dccb; }
   * { box-sizing: border-box; }
@@ -44,7 +44,8 @@
     <ul>
       <li>You don't need an account. We never ask for your name, email or phone number in the app.</li>
       <li>Your quiz answers, scores and settings stay on your iPhone.</li>
-      <li>No ads, no advertising trackers, no analytics, and we don't sell or share your data.</li>
+      <li>No ads, no advertising trackers, and we don't sell your data or share it with advertisers.</li>
+      <li>From version 1.1.0, the app counts how often its unlock screen (the page with the prices) is opened, using a random ID. It doesn't record what you study.</li>
       <li>Payments are handled by Apple. We never see your card details.</li>
       <li>Our purchase service (RevenueCat) receives an anonymous ID and, if you buy a subscription or the one-time unlock, your Apple receipt, so it can confirm and restore your access.</li>
     </ul>
@@ -74,7 +75,7 @@
   <p>Apple takes every payment, including subscription renewals, and handles your Apple Account, card and billing details under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Apple tells us about sales in aggregate (for example, totals by country) but does not give us your name, email or payment details.</p>
   <p>You manage or cancel a subscription with Apple, either from Settings in the app or in your iPhone's Settings under your name, then Subscriptions. We can't cancel it for you, and deleting the app does not cancel it.</p>
   <h3>RevenueCat</h3>
-  <p>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to check that a purchase or subscription is valid, unlock the full content while you have access, and let you restore your purchase on a new device. RevenueCat acts as our data processor. The app contacts RevenueCat when it opens and when you buy or restore, and Apple confirms subscription changes to it. RevenueCat receives:</p>
+  <p>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to check that a purchase or subscription is valid, unlock the full content while you have access, and let you restore your purchase on a new device. RevenueCat acts as our data processor. The app contacts RevenueCat when it opens, when you buy or restore, and to send the unlock screen counts described below, and Apple confirms subscription changes to it. RevenueCat receives:</p>
   <ul>
     <li>a random, anonymous app user ID created by the app (not linked to your name or Apple Account);</li>
     <li>your App Store receipt and transaction details (product, price, currency, date);</li>
@@ -82,7 +83,8 @@
     <li>basic technical details such as device type, iOS version, app version, country/storefront and language;</li>
     <li>the time the app last checked your purchase status.</li>
   </ul>
-  <p>We use this to provide what you paid for, to prevent fraud, and to see overall sales figures. We do not combine it with any other information about you, and it is not used for advertising.</p>
+  <p><strong>Unlock screen counts.</strong> From version 1.1.0, when you open the unlock screen and there is still something to buy, the app tells RevenueCat. It sends an event ID, the time, your random app user ID, a random ID for that session, and the names of the screen and the set of plans shown. It does not send your name, your email, an advertising ID or anything about your answers or study. We use it only to see what share of people reach that screen, so we can improve it. RevenueCat handles it for us, and it goes to no one else. You can turn these counts off at any time in the app's Settings.</p>
+  <p>We use the rest of this information to provide what you paid for, to prevent fraud, and to see overall sales figures. We do not combine any of it with other information about you, and none of it is used for advertising.</p>
 
   <h2>4. If you contact us</h2>
   <p>If you email us, we receive your email address and whatever you choose to include. We use it only to reply and help you, and we delete the conversation within 24 months of our last exchange unless we need to keep it longer to resolve a dispute.</p>
@@ -90,7 +92,7 @@
   <h2>5. What we don't do</h2>
   <ul>
     <li>No advertising, advertising SDKs or ad identifiers (IDFA). The app never asks for permission to track you.</li>
-    <li>No analytics or behavioural tracking.</li>
+    <li>No tracking of what you do in the app, apart from the unlock screen counts described in section 3.</li>
     <li>No location, contacts, photos, camera, microphone or health data.</li>
     <li>No selling, renting or sharing of personal data with data brokers or advertisers.</li>
   </ul>
@@ -101,6 +103,7 @@
     <tr><th>What</th><th>Why</th><th>Legal basis (UK GDPR Art. 6)</th></tr>
     <tr><td>Purchase, subscription and receipt data (via RevenueCat)</td><td>Confirm, unlock and restore your purchase, and keep your access in step with your subscription</td><td>Performance of a contract (6(1)(b))</td></tr>
     <tr><td>Purchase data in aggregate</td><td>Fraud prevention, understanding sales</td><td>Legitimate interests (6(1)(f))</td></tr>
+    <tr><td>Unlock screen counts (via RevenueCat)</td><td>See what share of people reach the unlock screen, and improve it</td><td>Legitimate interests (6(1)(f))</td></tr>
     <tr><td>Sales and tax records</td><td>Accounting and tax law</td><td>Legal obligation (6(1)(c))</td></tr>
     <tr><td>Emails you send us</td><td>Reply and give support</td><td>Legitimate interests (6(1)(f))</td></tr>
   </table>
@@ -108,6 +111,7 @@
   <h2>7. How long we keep data</h2>
   <ul>
     <li>Data on your device: until you delete the app or reset it.</li>
+    <li>Unlock screen counts: held by RevenueCat with the anonymous ID they belong to, for no longer than the app is available.</li>
     <li>RevenueCat purchase and subscription records, including after a subscription ends: for as long as the app is available, so you can restore your purchase, then deleted. Tell us if you want yours deleted sooner (see section 9).</li>
     <li>Sales and tax records: 6 years, as UK tax rules require.</li>
     <li>Support emails: up to 24 months after our last exchange.</li>
