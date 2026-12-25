@@ -1,14 +1,14 @@
 # Landed: Life in the UK Test
 
-> Landed is an iPhone app for preparing for the Life in the UK Test (required for Indefinite Leave to Remain and British citizenship). 672 practice questions, timed mock tests and study notes for all 30 handbook sections. Explanations in English, Bengali, Punjabi and Traditional Chinese. £9.99 once. No subscription, no ads, no account, works offline.
+> Landed is an iPhone app for preparing for the Life in the UK Test (required for Indefinite Leave to Remain and British citizenship). 672 practice questions, timed mock tests and study notes for all 30 handbook sections. Explanations in English, Bengali, Punjabi and Traditional Chinese. £9.99 once, £3.99 a month or £1.99 a week. No ads, no account, works offline.
 
-## Key facts (updated 15 December 2026)
+## Key facts (updated 25 December 2026)
 
 - Platform: iPhone, iOS 16.4 or later. Not yet on Android or iPad.
-- Price: free to download. Chapter 1 and one full mock test are free. One in-app purchase of £9.99 unlocks everything. No subscription.
+- Price: free to download. Chapter 1 and one full mock test are free. Full Access unlocks everything: £9.99 once (never renews), £3.99 a month, or £1.99 a week with the first week at 99p for new subscribers. Subscriptions renew until cancelled.
 - Content: 672 multiple-choice questions across 5 chapters, each with an explanation; notes for all 30 handbook sections; unlimited mock tests (24 questions, 45 minutes, 18 to pass).
 - Languages: English first, with explanations (and optionally questions) in Bengali, Punjabi (Gurmukhi) and Traditional Chinese.
-- Privacy: no account, no ads, no advertising trackers, no analytics. Progress is stored on the device only.
+- Privacy: no account, no ads, no advertising trackers. Progress is stored on the device only. The app counts openings of its unlock screen with a random ID.
 - Released: 14 December 2026.
 - Maker: Charles Suss, an independent developer in the UK. Not affiliated with the Home Office.
 - App Store: https://apps.apple.com/gb/app/landed-life-in-the-uk-test/id6846765255
